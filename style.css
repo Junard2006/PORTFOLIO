@@ -1,0 +1,89 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+    background-color: #f8fafc;
+    color: #334155;
+}
+
+section {
+    height: 100vh;
+    min-height: 100vh;
+    padding: 40px 0;
+    overflow: hidden;
+}
+
+#contact {
+    height: auto !important;
+    min-height: auto !important;
+    padding: 40px 0 !important;
+}
+
+.bg-dark-slate { background-color: #090c15 !important; }
+.bg-soft-light { background-color: #f1f5f9 !important; }
+
+.section-title {
+    font-weight: 800;
+    position: relative;
+    padding-bottom: 12px;
+    background: linear-gradient(90deg, #1e1b4b, #312e81, #4338ca);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 3.5px;
+    background: linear-gradient(90deg, #1e1b4b, #312e81, #4338ca);
+    border-radius: 2px;
+}
+
+.card-description {
+    line-height: 1.5;
+    text-align: left;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #090a14 0%, #131230 50%, #1e1b4b 100%);
+}
+.fw-extrabold { font-weight: 800; }
+
+.portfolio-card {
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    background-color: #ffffff;
+    border-radius: 8px !important;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(30, 27, 75, 0.12) !important;
+}
+
+.portfolio-card i {
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+.portfolio-card:hover i {
+    transform: scale(1.1) rotate(3deg);
+}
+
+.project-card {
+    border: none !important;
+}
+
+.btn-gradient-blue {
+    background: linear-gradient(90deg, #1e40af, #2563eb);
+    color: #ffffff !important;
+    border: none;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-gradient-blue:hover {
+    background: linear-gradient(90deg, #1d4ed8, #3b82f6);
+    transform: translateY(-1px);
+}
